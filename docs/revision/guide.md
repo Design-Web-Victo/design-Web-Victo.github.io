@@ -76,8 +76,14 @@
 
 ### Exercices de révision 
 
-
 - [x] [Examen 2 - révision A](./examen2_revision_a.md){target=_blank} (surtout la question #2)
 
 
+## Épreuve finale
 
+L'évaluation peut porter sur tout ce qui a été vu durant la session. 
+
+### Exercices de révision 
+
+- [x] [Épreuve finale - Révision A](./epreuve_finale_revision_a.md){target=_blank}
+- [x] [Épreuve finale - Révision B](./epreuve_finale_revision_b.md){target=_blank}

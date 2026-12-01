@@ -160,6 +160,10 @@ nav = [
     ]},
     { "JavaScript" = [
       { "Revision A" = "revision/examen2_revision_a.md" },
+    ]},
+    { "Épreuve finale" = [
+      { "Révision A" = "revision/epreuve_finale_revision_a.md"},
+      { "Révision B" = "revision/epreuve_finale_revision_b.md"},
     ]}
   ]},
   { "Utilisation de l'ia" = "utilisation_ia.md" },
