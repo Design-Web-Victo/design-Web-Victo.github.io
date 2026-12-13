@@ -164,6 +164,7 @@ nav = [
     { "Épreuve finale" = [
       { "Révision A" = "revision/epreuve_finale_revision_a.md"},
       { "Révision B" = "revision/epreuve_finale_revision_b.md"},
+      { "Révision C" = "revision/epreuve_finale_revision_c.md"},
     ]}
   ]},
   { "Utilisation de l'ia" = "utilisation_ia.md" },
